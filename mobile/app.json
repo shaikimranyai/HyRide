@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "HyRide",
+    "slug": "hyride",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/logo.png",
+    "scheme": "hyride",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.local.hyderabadrides",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "We use your exact GPS location to set the pickup point for Hyderabad rides."
+      }
+    },
+    "android": {
+      "package": "com.local.hyderabadrides",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "We use your exact GPS location to set the pickup point for Hyderabad rides."
+        }
+      ]
+    ]
+  }
+}
